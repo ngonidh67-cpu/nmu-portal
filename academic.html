@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Full Academic Record</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI,Arial,sans-serif;
+}
+
+body{
+background:#eef2f7;
+display:flex;
+min-height:100vh;
+}
+
+/* Sidebar */
+
+.sidebar{
+
+width:250px;
+background:white;
+box-shadow:0 0 15px rgba(0,0,0,.08);
+
+}
+
+.profile{
+
+padding:30px 20px;
+text-align:center;
+border-bottom:1px solid #e5e5e5;
+
+}
+
+.avatar{
+
+width:80px;
+height:80px;
+background:#002147;
+border-radius:50%;
+margin:auto;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:34px;
+color:white;
+margin-bottom:15px;
+
+}
+
+.profile h3{
+
+color:#002147;
+
+}
+
+.profile p{
+
+font-size:13px;
+color:#666;
+margin-top:5px;
+
+}
+
+.menu{
+
+padding:15px;
+
+}
+
+.menu a{
+
+display:block;
+padding:16px;
+text-decoration:none;
+color:#333;
+border-radius:10px;
+margin-bottom:10px;
+transition:.3s;
+
+}
+
+.menu a:hover{
+
+background:#f2f5fa;
+
+}
+
+.active{
+
+background:#eef4ff;
+color:#002147 !important;
+font-weight:bold;
+
+}
+
+/* Main */
+
+.main{
+
+flex:1;
+
+}
+
+header{
+
+background:white;
+padding:20px 40px;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+box-shadow:0 2px 10px rgba(0,0,0,.05);
+
+}
+
+header img{
+
+width:280px;
+
+}
+
+.logout{
+
+position:absolute;
+right:40px;
+text-decoration:none;
+color:#666;
+font-weight:600;
+
+}
+
+.content{
+
+padding:35px;
+
+}
+
+.card{
+
+background:white;
+padding:30px;
+border-radius:18px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+.card h1{
+
+color:#002147;
+margin-bottom:8px;
+
+}
+
+.card p{
+
+color:#777;
+margin-bottom:25px;
+
+}
+
+.search{
+
+width:100%;
+padding:14px;
+border:1px solid #ddd;
+border-radius:10px;
+font-size:15px;
+margin-bottom:25px;
+
+}
+
+table{
+
+width:100%;
+border-collapse:collapse;
+
+}
+
+th{
+
+background:#002147;
+color:white;
+padding:14px;
+text-align:left;
+
+}
+
+td{
+
+padding:12px;
+border-bottom:1px solid #eee;
+
+}
+
+tr:hover{
+
+background:#f7f9fc;
+
+}
+
+.pass{
+
+color:green;
+font-weight:bold;
+
+}
+
+.complete{
+
+color:#0b7d3b;
+font-weight:bold;
+
+}
+
+@media(max-width:900px){
+
+body{
+
+display:block;
+
+}
+
+.sidebar{
+
+width:100%;
+
+}
+
+header{
+
+padding:20px;
+
+}
+
+.logout{
+
+position:static;
+margin-left:20px;
+
+}
+
+.content{
+
+padding:15px;
+
+}
+
+table{
+
+font-size:12px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<div class="profile">
+
+<div class="avatar">👤</div>
+
+<h3>Welcome, Student</h3>
+
+<p>Ngonidzashe Dhlakama</p>
+
+<p>Student No: 220338361</p>
+
+</div>
+
+<div class="menu">
+
+<a href="financial.html">💰 Financial Record</a>
+
+<a href="progress.html">📈 Progress Report</a>
+
+<a href="academic.html" class="active">🎓 Full Academic Record</a>
+
+</div>
+
+</div>
+
+<div class="main">
+
+<header>
+
+<img src="logo.png">
+
+<a href="index.html" class="logout">Log Out</a>
+
+</header>
+
+<div class="content">
+
+<div class="card">
+
+<h1>Full Academic Record</h1>
+
+<p>View your complete academic history.</p>
+
+<input
+class="search"
+id="search"
+type="text"
+placeholder="Search module..."
+onkeyup="searchTable()">
+
+<table id="record">
+
+<tr>
+
+<th>Module Code</th>
+
+<th>Module Name</th>
+
+<th>Pass</th>
+
+<th>Completed</th>
+
+</tr>
+<tr><td>ITVL101</td><td>Computer Literacy</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JJSV100</td><td>Legal Skills</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JJSV112</td><td>Numeracy Skills</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JJUV100</td><td>Legal Interpretation</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JLKV100</td><td>Introduction To Law</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JLPV101</td><td>Law Of Persons</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JLVV102</td><td>Family Law</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>LELV101</td><td>Academic English (Law)</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JJCV200</td><td>Criminal Law</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JJHV202</td><td>Human Rights Law</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JJTV200</td><td>Constitutional Law</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JLCV200</td><td>Law Of Contract</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JLJV202</td><td>Private International Law</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JLSV201</td><td>Law Of Succession</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JLTV211</td><td>Law Of Property</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>LELV202</td><td>Language And The Law In A Multilingual Society</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JBEV300</td><td>Business Entities Law</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JJBV300</td><td>Civil Procedure</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JJEV300</td><td>Law Of Evidence</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JJPV300</td><td>Criminal Procedure</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JJVV301</td><td>Public International Law</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JLDV300</td><td>Law Of Delict</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JLQV302</td><td>Law Of Sale And Lease</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JLXV300</td><td>African Customary Law</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JMLV300</td><td>Labour Law</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JARL412</td><td>Law And Regional Integration In Africa</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JCLV402</td><td>Consumer Protection And Credit Law</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JILB401</td><td>Insolvency, Liquidation And Business Rescue</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JJJV402</td><td>Jurisprudence</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JJWV400</td><td>Legal Practice</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JMCV401</td><td>ICT Law</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JMHV401</td><td>Law Of International Trade</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+
+<tr><td>JJAV401</td><td>Administrative Law</td><td class="pass">Pass</td><td class="complete">Completed</td></tr>
+</table>
+
+<div style="margin-top:25px;display:flex;gap:15px;flex-wrap:wrap;">
+
+<button onclick="window.print()" style="padding:12px 20px;background:#002147;color:white;border:none;border-radius:8px;cursor:pointer;">
+🖨 Print Record
+</button>
+
+<button onclick="window.location.href='dashboard.html'" style="padding:12px 20px;background:#555;color:white;border:none;border-radius:8px;cursor:pointer;">
+⬅ Back to Dashboard
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function searchTable(){
+
+let input=document.getElementById("search");
+let filter=input.value.toUpperCase();
+let table=document.getElementById("record");
+let tr=table.getElementsByTagName("tr");
+
+for(let i=1;i<tr.length;i++){
+
+let td=tr[i].getElementsByTagName("td")[1];
+
+if(td){
+
+let txtValue=td.textContent||td.innerText;
+
+if(txtValue.toUpperCase().indexOf(filter)>-1){
+
+tr[i].style.display="";
+
+}else{
+
+tr[i].style.display="none";
+
+}
+
+}
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>

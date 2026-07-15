@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Dashboard</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#f4f6f9;
+}
+
+header{
+background:#002147;
+padding:20px;
+text-align:center;
+}
+
+header img{
+width:220px;
+max-width:90%;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+padding:40px 0;
+}
+
+h1{
+text-align:center;
+color:#002147;
+margin-bottom:10px;
+}
+
+.subtitle{
+text-align:center;
+color:#666;
+margin-bottom:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:18px;
+text-align:center;
+text-decoration:none;
+color:#002147;
+box-shadow:0 10px 20px rgba(0,0,0,.12);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h2{
+margin-top:15px;
+}
+
+.icon{
+font-size:55px;
+}
+
+footer{
+margin-top:50px;
+padding:20px;
+text-align:center;
+color:#777;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="logo.png" alt="NMU Logo">
+
+</header>
+
+<div class="container">
+
+<h1>Welcome Student</h1>
+
+<p class="subtitle">
+Select an option below.
+</p>
+
+<div class="cards">
+
+<a href="financial.html" class="card">
+
+<div class="icon">💳</div>
+
+<h2>Financial Record</h2>
+
+</a>
+
+<a href="progress.html" class="card">
+
+<div class="icon">📈</div>
+
+<h2>Progress Report</h2>
+
+</a>
+
+<a href="academic.html" class="card">
+
+<div class="icon">🎓</div>
+
+<h2>Full Academic Record</h2>
+
+</a>
+
+</div>
+
+</div>
+
+<footer>
+
+Personal Academic Record
+
+</footer>
+
+</body>
+</html>
